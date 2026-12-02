@@ -1,2 +1,0 @@
-# Gamepit
-three small games
